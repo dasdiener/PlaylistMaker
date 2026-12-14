@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Общие -->
+    <dimen name="padding_screen">16dp</dimen>
+    <dimen name="corner_radius">16dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="icon_padding">8dp</dimen>
+
+    <!-- Главный экран -->
+    <dimen name="text_size_title">22sp</dimen>
+    <dimen name="text_size_button">22sp</dimen>
+    <dimen name="margin_between_buttons">16dp</dimen>
+
+    <!-- Экран настроек -->
+    <dimen name="settings_header_height">56dp</dimen>
+    <dimen name="settings_header_text_size">26sp</dimen>
+    <dimen name="settings_header_margin_top">10dp</dimen>
+    <dimen name="settings_header_margin_start">12dp</dimen>
+    <dimen name="settings_header_gap">6dp</dimen>
+    <dimen name="settings_list_margin_top">24dp</dimen>
+    <dimen name="settings_item_height">61dp</dimen>
+    <dimen name="settings_item_padding_start">16dp</dimen>
+    <dimen name="settings_item_text_size">16sp</dimen>
+</resources>
