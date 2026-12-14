@@ -7,4 +7,7 @@
     <string name="share_app">Поделиться приложением</string>
     <string name="write_to_support">Написать в поддержку</string>
     <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="toast_search">cowboyclicker</string>
+    <string name="toast_media">other click</string>
+    <string name="toast_settings">and other click</string>
 </resources>
