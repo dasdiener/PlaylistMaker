@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
     android:orientation="vertical">
+
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -12,8 +14,8 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="@dimen/settings_header_margin_start"
-        android:paddingTop="@dimen/settings_header_margin_top"
-        android:paddingEnd="@dimen/padding_screen">
+        android:paddingEnd="@dimen/padding_screen"
+        tools:ignore="UseCompoundDrawables">
 
         <ImageView
             android:id="@+id/back_button"
@@ -32,102 +34,61 @@
             android:textSize="@dimen/settings_header_text_size" />
     </LinearLayout>
 
+    <!-- Список пунктов -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="@dimen/settings_list_margin_top"
         android:orientation="vertical">
 
-        <LinearLayout
+        <!-- Темная тема: один SwitchCompat с текстом -->
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/theme_switch"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/settings_item_height"
+            android:paddingStart="@dimen/settings_item_padding_start"
+            android:paddingEnd="@dimen/padding_screen"
+            android:text="@string/dark_theme"
+            android:textColor="@color/black"
+            android:textSize="@dimen/settings_item_text_size" />
+
+        <!-- Поделиться -->
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:gravity="center_vertical"
-            android:orientation="horizontal"
             android:paddingStart="@dimen/settings_item_padding_start"
-            android:paddingEnd="@dimen/padding_screen">
+            android:paddingEnd="@dimen/padding_screen"
+            android:text="@string/share_app"
+            android:textColor="@color/black"
+            android:textSize="@dimen/settings_item_text_size"
+            app:drawableEndCompat="@drawable/ic_share"
+            app:drawableTint="@color/icon_secondary" />
 
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/dark_theme"
-                android:textColor="@color/black"
-                android:textSize="@dimen/settings_item_text_size" />
-
-            <androidx.appcompat.widget.SwitchCompat
-                android:id="@+id/theme_switch"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
-        </LinearLayout>
-
-        <LinearLayout
+        <!-- Поддержка -->
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:gravity="center_vertical"
-            android:orientation="horizontal"
             android:paddingStart="@dimen/settings_item_padding_start"
-            android:paddingEnd="@dimen/padding_screen">
+            android:paddingEnd="@dimen/padding_screen"
+            android:text="@string/write_to_support"
+            android:textColor="@color/black"
+            android:textSize="@dimen/settings_item_text_size"
+            app:drawableEndCompat="@drawable/ic_support"
+            app:drawableTint="@color/icon_secondary" />
 
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/share_app"
-                android:textColor="@color/black"
-                android:textSize="@dimen/settings_item_text_size" />
-
-            <ImageView
-                android:layout_width="@dimen/icon_size"
-                android:layout_height="@dimen/icon_size"
-                android:src="@drawable/ic_share"
-                app:tint="@color/icon_secondary" />
-        </LinearLayout>
-
-        <LinearLayout
+        <!-- Соглашение -->
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:gravity="center_vertical"
-            android:orientation="horizontal"
             android:paddingStart="@dimen/settings_item_padding_start"
-            android:paddingEnd="@dimen/padding_screen">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/write_to_support"
-                android:textColor="@color/black"
-                android:textSize="@dimen/settings_item_text_size" />
-
-            <ImageView
-                android:layout_width="@dimen/icon_size"
-                android:layout_height="@dimen/icon_size"
-                android:src="@drawable/ic_support"
-                app:tint="@color/icon_secondary" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="@dimen/settings_item_height"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:paddingStart="@dimen/settings_item_padding_start"
-            android:paddingEnd="@dimen/padding_screen">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/user_agreement"
-                android:textColor="@color/black"
-                android:textSize="@dimen/settings_item_text_size" />
-
-            <ImageView
-                android:layout_width="@dimen/icon_size"
-                android:layout_height="@dimen/icon_size"
-                android:src="@drawable/ic_arrow_forward"
-                app:tint="@color/icon_secondary" />
-        </LinearLayout>
-
+            android:paddingEnd="@dimen/padding_screen"
+            android:text="@string/user_agreement"
+            android:textColor="@color/black"
+            android:textSize="@dimen/settings_item_text_size"
+            app:drawableEndCompat="@drawable/ic_arrow_forward"
+            app:drawableTint="@color/icon_secondary" />
     </LinearLayout>
 </LinearLayout>
