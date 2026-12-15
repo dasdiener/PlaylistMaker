@@ -11,11 +11,11 @@
 
     <dimen name="settings_header_height">56dp</dimen>
     <dimen name="settings_header_text_size">26sp</dimen>
-    <dimen name="settings_header_margin_top">10dp</dimen>
-    <dimen name="settings_header_margin_start">12dp</dimen>
-    <dimen name="settings_header_gap">6dp</dimen>
+    <dimen name="settings_header_margin_top">8dp</dimen>
+    <dimen name="settings_header_margin_start">16dp</dimen>
+    <dimen name="settings_header_gap">8dp</dimen>
     <dimen name="settings_list_margin_top">24dp</dimen>
-    <dimen name="settings_item_height">61dp</dimen>
+    <dimen name="settings_item_height">64dp</dimen>
     <dimen name="settings_item_padding_start">16dp</dimen>
     <dimen name="settings_item_text_size">16sp</dimen>
 </resources>
