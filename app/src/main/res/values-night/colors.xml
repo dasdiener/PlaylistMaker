@@ -1,0 +1,9 @@
+<resources>
+    <color name="background_main">#1A1B22</color>
+    <color name="background_settings">#1A1B22</color>
+    <color name="button_bg">#FFFFFF</color>
+    <color name="text_on_button">#1A1B22</color>
+    <color name="text_title_main">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="icon_secondary">#AEAFB4</color>
+</resources>
