@@ -24,19 +24,9 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:layout_marginBottom="@dimen/margin_between_buttons"
-        android:fontFamily="sans-serif-medium"
-        android:gravity="center"
         android:text="@string/search"
-        android:textAllCaps="false"
-        android:textColor="@color/text_primary"
-        android:textSize="@dimen/text_size_button"
-        app:backgroundTint="@color/white"
-        app:cornerRadius="@dimen/corner_radius"
         app:icon="@drawable/ic_search"
-        app:iconGravity="textStart"
-        app:iconPadding="@dimen/icon_padding"
-        app:iconSize="@dimen/icon_size"
-        app:iconTint="@color/text_primary" />
+        style="@style/ButtonMain"/>
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/media_button"
@@ -44,37 +34,16 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:layout_marginBottom="@dimen/margin_between_buttons"
-        android:fontFamily="sans-serif-medium"
-        android:gravity="center"
         android:text="@string/media"
-        android:textAllCaps="false"
-        android:textColor="@color/text_primary"
-        android:textSize="@dimen/text_size_button"
-        app:backgroundTint="@color/white"
-        app:cornerRadius="@dimen/corner_radius"
         app:icon="@drawable/ic_media"
-        app:iconGravity="textStart"
-        app:iconPadding="@dimen/icon_padding"
-        app:iconSize="@dimen/icon_size"
-        app:iconTint="@color/text_primary" />
+        style="@style/ButtonMain"/>
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/settings_button"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:fontFamily="sans-serif-medium"
-        android:gravity="center"
         android:text="@string/settings"
-        android:textAllCaps="false"
-        android:textColor="@color/text_primary"
-        android:textSize="@dimen/text_size_button"
-        app:backgroundTint="@color/white"
-        app:cornerRadius="@dimen/corner_radius"
         app:icon="@drawable/ic_settings"
-        app:iconGravity="textStart"
-        app:iconPadding="@dimen/icon_padding"
-        app:iconSize="@dimen/icon_size"
-        app:iconTint="@color/text_primary" />
-
+        style="@style/ButtonMain"/>
 </LinearLayout>
