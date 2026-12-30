@@ -22,7 +22,7 @@
             android:layout_width="@dimen/icon_size"
             android:layout_height="@dimen/icon_size"
             android:src="@drawable/ic_arrow_back"
-            app:tint="@color/text_primary"/>
+            app:tint="@color/text_primary" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -42,30 +42,33 @@
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/theme_switch"
+            style="@style/SettingsSwitch"
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
-            android:text="@string/dark_theme"
-            style="@style/SettingsSwitch"/>
+            android:text="@string/dark_theme" />
 
         <TextView
+            android:id="@+id/share_button"
+            style="@style/SettingsItem"
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/share_app"
-            app:drawableEndCompat="@drawable/ic_share"
-            style="@style/SettingsItem"/>
+            app:drawableEndCompat="@drawable/ic_share" />
 
         <TextView
+            android:id="@+id/support_button"
+            style="@style/SettingsItem"
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/write_to_support"
-            app:drawableEndCompat="@drawable/ic_support"
-            style="@style/SettingsItem"/>
+            app:drawableEndCompat="@drawable/ic_support" />
 
         <TextView
+            android:id="@+id/agreement_button"
+            style="@style/SettingsItem"
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/user_agreement"
-            app:drawableEndCompat="@drawable/ic_arrow_forward"
-            style="@style/SettingsItem"/>
+            app:drawableEndCompat="@drawable/ic_arrow_forward" />
     </LinearLayout>
 </LinearLayout>
