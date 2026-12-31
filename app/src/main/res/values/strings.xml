@@ -12,4 +12,6 @@
     <string name="theme_of_mail">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
     <string name="text_of_mail">Спасибо разработчикам и разработчицам за крутое приложение!</string>
     <string name="web_link">https://yandex.ru/legal/practicum_offer/ru/</string>
+    <string name="back">Назад</string>
+    <string name="clear">Очистить</string>
 </resources>

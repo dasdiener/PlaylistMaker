@@ -6,4 +6,7 @@
     <color name="text_title_main">#FFFFFF</color>
     <color name="text_primary">#FFFFFF</color>
     <color name="icon_secondary">#AEAFB4</color>
+    <color name="search_field_bg">#FFFFFF</color>
+    <color name="search_hint">#1A1B22</color>
+    <color name="search_text">#1A1B22</color>
 </resources>
