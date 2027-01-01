@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat
 import android.text.TextWatcher
 import android.text.Editable
 import android.view.View
+import android.view.inputmethod.InputMethodManager
 
 
 class SearchActivity : AppCompatActivity() {
@@ -24,6 +25,8 @@ class SearchActivity : AppCompatActivity() {
         }
         clearButton.setOnClickListener {
             searchEditText.setText("")
+            val imm = getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager
+            imm.hideSoftInputFromWindow(searchEditText.windowToken, 0)
         }
         searchEditText.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {
