@@ -53,7 +53,8 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/share_app"
-            app:drawableEndCompat="@drawable/ic_share" />
+            app:drawableEndCompat="@drawable/ic_share"
+            android:drawableTint="@color/icon_secondary"/>
 
         <TextView
             android:id="@+id/support_button"
@@ -61,7 +62,8 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/write_to_support"
-            app:drawableEndCompat="@drawable/ic_support" />
+            app:drawableEndCompat="@drawable/ic_support"
+            android:drawableTint="@color/icon_secondary"/>
 
         <TextView
             android:id="@+id/agreement_button"
@@ -69,6 +71,7 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/settings_item_height"
             android:text="@string/user_agreement"
-            app:drawableEndCompat="@drawable/ic_arrow_forward" />
+            app:drawableEndCompat="@drawable/ic_arrow_forward"
+            android:drawableTint="@color/icon_secondary"/>
     </LinearLayout>
 </LinearLayout>
